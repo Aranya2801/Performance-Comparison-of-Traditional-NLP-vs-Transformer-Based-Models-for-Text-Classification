@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite it as below."
+type: software
+title: "NLP Benchmark Suite"
+subtitle: "Performance Comparison of Traditional NLP vs Transformer-Based Models for Text Classification"
+version: 2.0.0
+date-released: "2025-06-01"
+license: MIT
+url: "https://github.com/nlp-benchmark-suite/nlp-benchmark"
+repository-code: "https://github.com/nlp-benchmark-suite/nlp-benchmark"
+keywords:
+  - nlp
+  - transformers
+  - bert
+  - text-classification
+  - machine-learning
+  - deep-learning
+  - benchmark
+  - research
+  - explainable-ai
+  - mlops
+abstract: >
+  A production-grade NLP research platform that rigorously benchmarks traditional ML 
+  models (LR, NB, SVM, RF, XGBoost, LightGBM) with BoW/TF-IDF/N-Grams/Word2Vec features 
+  against transformer architectures (BERT, RoBERTa, DeBERTa-v3, ModernBERT, TinyBERT) 
+  across 6 benchmark datasets with full MLOps integration, XAI, statistical significance 
+  testing, and automated report generation.
+authors:
+  - family-names: "Research Team"
+    given-names: "NLP"
+    email: "research@nlp-benchmark.ai"
+preferred-citation:
+  type: software
+  title: "NLP Benchmark Suite: Performance Comparison of Traditional NLP vs Transformer-Based Models"
+  authors:
+    - family-names: "Research Team"
+      given-names: "NLP"
+  year: 2025
+  url: "https://github.com/nlp-benchmark-suite/nlp-benchmark"

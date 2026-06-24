@@ -1,0 +1,70 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+.venv/
+venv/
+env/
+
+# Testing / Coverage
+.pytest_cache/
+htmlcov/
+.coverage
+coverage.xml
+*.cover
+
+# Type checking
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb~
+
+# Data (large files — use DVC or direct download)
+datasets/raw/
+datasets/processed/
+.cache/
+
+# Model checkpoints (too large for git)
+models/saved/
+*.bin
+*.pt
+*.pth
+*.ckpt
+safetensors/
+
+# Experiment artifacts
+experiments/mlflow_artifacts/
+experiments/carbon_emissions.csv
+mlflow.db
+optuna.db
+
+# Logs
+logs/
+*.log
+
+# Reports (generated)
+reports/generated/
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+docker-compose.override.yml
