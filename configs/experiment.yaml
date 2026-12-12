@@ -1,0 +1,41 @@
+# Shared settings for every run script. Change here, not in the scripts.
+datasets: [ag_news, sst2, imdb]
+
+# training-set sizes for the learning curves; "full" = the whole train split
+sizes: [100, 300, 1000, 3000, 10000, full]
+# each subsample size is drawn with these seeds; full data uses seeds_full
+seeds: [0, 1, 2]
+seeds_full: [0]          # classical models are deterministic on full data
+seeds_full_neural: [0]    # one run per model at full size (CPU budget)
+seeds_large_neural: [0]   # neural runs at n >= 10000 also get one seed
+
+classical: [nb, tfidf_lr, tfidf_svm, nbsvm, char_lr]
+
+scratch:
+  # small transformer encoder trained from random init (no pretraining)
+  vocab_size: 16000
+  d_model: 128
+  layers: 2
+  heads: 4
+  ff: 256
+  dropout: 0.1
+  lr: 5.0e-4
+  batch_size: 32
+  max_epochs: 15
+  patience: 3
+  max_len: {ag_news: 96, sst2: 64, imdb: 256}
+
+fasttext:
+  dim: 64
+  buckets: 400000
+  lr: [0.05, 0.2]         # Adagrad, picked on validation per run
+  max_epochs: 20
+  patience: 3
+
+pretrained:
+  models: [distilbert-base-uncased]
+  lr: 3.0e-5
+  batch_size: 16
+  epochs: 3
+  warmup: 0.1
+  max_len: {ag_news: 96, sst2: 64, imdb: 256}
