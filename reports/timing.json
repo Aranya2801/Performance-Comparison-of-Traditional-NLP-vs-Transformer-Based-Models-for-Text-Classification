@@ -1,0 +1,92 @@
+{
+  "ag_news": {
+    "nb": {
+      "train_sec": 5.743847331999859,
+      "infer_ms_per_1k": 39.61656607006372
+    },
+    "tfidf_lr": {
+      "train_sec": 43.6270455089998,
+      "infer_ms_per_1k": 44.961800868580056
+    },
+    "tfidf_svm": {
+      "train_sec": 13.260877030999836,
+      "infer_ms_per_1k": 41.25360950263517
+    },
+    "nbsvm": {
+      "train_sec": 39.31093482899996,
+      "infer_ms_per_1k": 85.47296025250753
+    },
+    "char_lr": {
+      "train_sec": 131.8316302580006,
+      "infer_ms_per_1k": 251.64660976567617
+    },
+    "fasttext": {
+      "train_sec": 64.48872316699999,
+      "infer_ms_per_1k": 28.303465385497404
+    },
+    "scratch_tf": {
+      "train_sec": 5656.394425680999,
+      "infer_ms_per_1k": 1027.1502730981135
+    }
+  },
+  "sst2": {
+    "nb": {
+      "train_sec": 0.14349719600068056,
+      "infer_ms_per_1k": 11.967287204585515
+    },
+    "tfidf_lr": {
+      "train_sec": 0.21876281400000153,
+      "infer_ms_per_1k": 12.983880834940377
+    },
+    "tfidf_svm": {
+      "train_sec": 0.1551140640003723,
+      "infer_ms_per_1k": 12.499587589227323
+    },
+    "nbsvm": {
+      "train_sec": 0.4074690739998914,
+      "infer_ms_per_1k": 19.589982976222974
+    },
+    "char_lr": {
+      "train_sec": 0.9074824559993431,
+      "infer_ms_per_1k": 100.93717957165461
+    },
+    "fasttext": {
+      "train_sec": 3.949255772000015,
+      "infer_ms_per_1k": 13.696848984800313
+    },
+    "scratch_tf": {
+      "train_sec": 216.1482203989999,
+      "infer_ms_per_1k": 445.67255518973235
+    }
+  },
+  "imdb": {
+    "nb": {
+      "train_sec": 10.025883938000334,
+      "infer_ms_per_1k": 242.66975168937444
+    },
+    "tfidf_lr": {
+      "train_sec": 17.004939264999848,
+      "infer_ms_per_1k": 237.78381230446772
+    },
+    "tfidf_svm": {
+      "train_sec": 13.925821038999857,
+      "infer_ms_per_1k": 243.11556822993091
+    },
+    "nbsvm": {
+      "train_sec": 43.279358961999606,
+      "infer_ms_per_1k": 416.4557006556223
+    },
+    "char_lr": {
+      "train_sec": 54.41287870399901,
+      "infer_ms_per_1k": 1297.7762290468954
+    },
+    "fasttext": {
+      "train_sec": 98.74945079999998,
+      "infer_ms_per_1k": 134.9766128088227
+    },
+    "scratch_tf": {
+      "train_sec": 5305.175726246,
+      "infer_ms_per_1k": 6151.035721129577
+    }
+  }
+}
